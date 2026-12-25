@@ -1,0 +1,34 @@
+{
+  "name": "flotille-bridge-to-fluent",
+  "version": "0.2.5",
+  "private": true,
+  "description": "Flotille Bridge to Fluent: the Points block, the admin screens and the FluentCommunity dates script.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "npm run build:blocks && npm run build:admin && npm run build:dates",
+    "postbuild": "node bin/guard-build.mjs",
+    "build:blocks": "wp-scripts build --webpack-src-dir=src/blocks --webpack-copy-php --blocks-manifest --output-path=build/blocks --experimental-modules",
+    "build:admin": "wp-scripts build points=./points/index.js community=./community/index.js settings=./settings/index.js --webpack-src-dir=src/admin --output-path=build/admin",
+    "start": "wp-scripts start --webpack-src-dir=src/blocks --webpack-copy-php --blocks-manifest --output-path=build/blocks --experimental-modules",
+    "lint:js": "wp-scripts lint-js src",
+    "lint:style": "wp-scripts lint-style \"src/**/*.scss\"",
+    "format": "wp-scripts format src tests/e2e",
+    "build:dates": "wp-scripts build index=./index.js --webpack-src-dir=src/dates --output-path=build/dates"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "38.0.1"
+  },
+  "dependencies": {
+    "@wordpress/a11y": "5.4.1",
+    "@wordpress/api-fetch": "8.4.1",
+    "@wordpress/block-editor": "20.3.1",
+    "@wordpress/blocks": "17.4.1",
+    "@wordpress/components": "45.2.1",
+    "@wordpress/dataviews": "22.3.1",
+    "@wordpress/element": "10.4.1",
+    "@wordpress/i18n": "7.4.1",
+    "@wordpress/icons": "21.2.1",
+    "@wordpress/interactivity": "8.4.1",
+    "@wordpress/url": "5.4.1"
+  }
+}

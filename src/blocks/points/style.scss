@@ -1,0 +1,39 @@
+.wp-block-flotille-bridge-to-fluent-points {
+
+	.flotille-bridge-to-fluent-points-balance {
+		font-size: 1.25em;
+		font-weight: 600;
+	}
+
+	.flotille-bridge-to-fluent-points-rewards,
+	.flotille-bridge-to-fluent-points-history {
+		list-style: none;
+		margin: 0 0 1em;
+		padding: 0;
+
+		li {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.5em 1em;
+			align-items: center;
+			padding: 0.5em 0;
+			border-bottom: 1px solid currentcolor;
+			border-bottom-color: color-mix(in srgb, currentcolor 20%, transparent);
+		}
+	}
+
+	.flotille-bridge-to-fluent-points-reward-name {
+		flex: 1 1 12em;
+	}
+
+	.flotille-bridge-to-fluent-points-change {
+		min-width: 4em;
+		font-variant-numeric: tabular-nums;
+	}
+
+	.flotille-bridge-to-fluent-points-code {
+		font-family: monospace;
+		font-size: 1.2em;
+		font-weight: 600;
+	}
+}

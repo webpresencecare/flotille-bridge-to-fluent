@@ -1,0 +1,47 @@
+<?php
+/**
+ * Plugin Name:       Flotille Bridge to Fluent - Integrations for Fluent Plugins
+ * Plugin URI:        https://www.webpresencecare.com/plugins
+ * Description:       Points for members, community activity in FluentCRM and network tools for the Fluent plugins.
+ * Version:           0.2.5
+ * Requires at least: 7.2
+ * Requires PHP:      8.4
+ * Author:            Patricia BT
+ * Author URI:        https://patriciabt.com
+ * License:           GPL-2.0-or-later
+ * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+ * Text Domain:       flotille-bridge-to-fluent
+ * Domain Path:       /languages
+ * Network:           true
+ * Update URI:        https://github.com/webpresencecare/flotille-bridge-to-fluent
+ *
+ * @package Flotille\Bridge_To_Fluent
+ */
+
+declare( strict_types=1 );
+
+namespace Flotille\Bridge_To_Fluent;
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+define( 'FLOTILLE_BRIDGE_TO_FLUENT_VERSION', '0.2.5' );
+define( 'FLOTILLE_BRIDGE_TO_FLUENT_FILE', __FILE__ );
+define( 'FLOTILLE_BRIDGE_TO_FLUENT_DIR', __DIR__ );
+
+spl_autoload_register(
+	static function ( string $class_name ): void {
+		$prefix = __NAMESPACE__ . '\\';
+		if ( ! str_starts_with( $class_name, $prefix ) ) {
+			return;
+		}
+		$name = substr( $class_name, strlen( $prefix ) );
+		$file = __DIR__ . '/includes/class-' . strtolower( str_replace( '_', '-', $name ) ) . '.php';
+		if ( ! str_contains( $name, '\\' ) && is_readable( $file ) ) {
+			require_once $file;
+		}
+	}
+);
+
+add_action( 'plugins_loaded', array( Plugin::class, 'boot' ) );

@@ -1,0 +1,47 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "flotille-bridge-to-fluent/points",
+	"version": "0.1.0",
+	"title": "Points",
+	"category": "widgets",
+	"description": "The logged-in member's points: balance, rewards to redeem and recent history. Visitors see a link to log in.",
+	"keywords": [ "points", "rewards", "loyalty", "coupon" ],
+	"textdomain": "flotille-bridge-to-fluent",
+	"attributes": {
+		"showRewards": {
+			"type": "boolean",
+			"default": true
+		},
+		"showHistory": {
+			"type": "boolean",
+			"default": true
+		},
+		"historyCount": {
+			"type": "integer",
+			"default": 10
+		}
+	},
+	"supports": {
+		"html": false,
+		"interactivity": true,
+		"align": [ "wide", "full" ],
+		"color": {
+			"background": true,
+			"text": true,
+			"link": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"viewScriptModule": "file:./view.js",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,82 @@
+.flotille-bridge-to-fluent-screen {
+	max-width: 80rem;
+	margin-top: 1rem;
+
+	> * + * {
+		margin-top: 1rem;
+	}
+
+	.components-card + .components-card {
+		margin-top: 1rem;
+	}
+}
+
+.flotille-bridge-to-fluent-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.flotille-bridge-to-fluent-totals {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+	gap: 1rem;
+	margin: 0;
+
+	> div {
+		padding: 1rem;
+		background: #fff;
+		border: 1px solid #ddd;
+		border-radius: 2px;
+	}
+
+	dt {
+		color: #50575e;
+	}
+
+	dd {
+		margin: 0.25rem 0 0;
+		font-size: 1.5rem;
+		font-weight: 600;
+	}
+}
+
+.flotille-bridge-to-fluent-form {
+	display: grid;
+	gap: 1rem;
+	max-width: 40rem;
+}
+
+.flotille-bridge-to-fluent-events {
+	width: 100%;
+	border-collapse: collapse;
+
+	th,
+	td {
+		padding: 0.5rem;
+		text-align: start;
+		vertical-align: top;
+		border-bottom: 1px solid #ddd;
+	}
+
+	input[type="number"] {
+		width: 7rem;
+	}
+}
+
+.flotille-bridge-to-fluent-reward {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+	gap: 0.5rem 1rem;
+	align-items: end;
+	padding: 0.75rem 0;
+	border-bottom: 1px solid #ddd;
+}
+
+.flotille-bridge-to-fluent-save {
+	position: sticky;
+	bottom: 0;
+	z-index: 1;
+	padding: 0.75rem 0;
+	background: #f0f0f1;
+}
