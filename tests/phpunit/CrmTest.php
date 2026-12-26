@@ -38,6 +38,24 @@ class CrmTest extends Bridge_TestCase {
 		$this->assertArrayNotHasKey( 'crud', Crm::section( array(), (object) array( 'email' => 'nobody@example.com' ) ), 'No account, no points.' );
 	}
 
+	public function test_a_history_row_in_words_is_its_own_entry_for_translators(): void {
+		$row = array(
+			'event' => 'manual',
+			'note'  => 'Thanks',
+		);
+		$this->assertStringEndsWith( ': Thanks', Crm::describe( $row ) );
+
+		add_filter(
+			'gettext_with_context_flotille-bridge-to-fluent',
+			static function ( $translation, $text, $context ) {
+				return '%1$s: %2$s' === $text && 'points event and note' === $context ? '%1$s (%2$s)' : $translation;
+			},
+			10,
+			3
+		);
+		$this->assertStringEndsWith( ' (Thanks)', Crm::describe( $row ) );
+	}
+
 	public function test_adjust_form(): void {
 		$user    = $this->user( 'subscriber' );
 		$contact = (object) array( 'user_id' => $user );

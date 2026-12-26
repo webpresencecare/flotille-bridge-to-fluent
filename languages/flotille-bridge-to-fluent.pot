@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-26T09:54:24+01:00\n"
-"Project-Id-Version: Flotille Bridge to Fluent - Integrations for Fluent Plugins 0.2.7\n"
+"POT-Creation-Date: 2026-12-26T13:31:17+01:00\n"
+"Project-Id-Version: Flotille Bridge to Fluent - Integrations for Fluent Plugins 0.2.8\n"
 "Report-Msgid-Bugs-To: https://github.com/webpresencecare/flotille-bridge-to-fluent/issues\n"
 "X-Domain: flotille-bridge-to-fluent\n"
 "X-Generator: WP-CLI 3.1.0-alpha-909b036\n"
@@ -53,7 +53,7 @@ msgstr ""
 #: includes/class-privacy.php:87
 #: includes/class-privacy.php:119
 #: includes/class-privacy.php:127
-#: build/admin/points.js:227
+#: build/admin/points.js:228
 #: build/admin/settings.js:1
 #: build/admin/settings.js:3
 msgid "Points"
@@ -206,10 +206,9 @@ msgid "Comment on “%s”"
 msgstr ""
 
 #. translators: 1: date, 2: a post or comment (a link).
-#. translators: 1: what earned or spent the points, 2: a note.
 #: includes/class-community.php:135
-#: includes/class-crm.php:242
 #, php-format
+msgctxt "date and activity"
 msgid "%1$s: %2$s"
 msgstr ""
 
@@ -301,18 +300,18 @@ msgstr ""
 
 #: includes/class-crm.php:118
 #: includes/class-crm.php:119
-#: build/admin/points.js:226
 #: build/admin/points.js:227
+#: build/admin/points.js:228
 msgid "Adjust points"
 msgstr ""
 
 #: includes/class-crm.php:120
-#: build/admin/points.js:227
+#: build/admin/points.js:228
 msgid "Save"
 msgstr ""
 
 #: includes/class-crm.php:124
-#: build/admin/points.js:226
+#: build/admin/points.js:227
 msgid "Points to add (a minus sign removes them)"
 msgstr ""
 
@@ -350,7 +349,7 @@ msgstr[1] ""
 
 #: includes/class-crm.php:219
 #: includes/class-privacy.php:123
-#: build/admin/points.js:227
+#: build/admin/points.js:228
 msgid "Date"
 msgstr ""
 
@@ -361,6 +360,13 @@ msgstr ""
 
 #: includes/class-crm.php:225
 msgid "Whole history"
+msgstr ""
+
+#. translators: 1: what earned or spent the points, 2: a note.
+#: includes/class-crm.php:242
+#, php-format
+msgctxt "points event and note"
+msgid "%1$s: %2$s"
 msgstr ""
 
 #: includes/class-ledger.php:244
@@ -528,17 +534,17 @@ msgid "Logged-in members only. Choose the forms below, or leave empty for all."
 msgstr ""
 
 #: includes/class-points.php:200
-#: build/admin/points.js:227
+#: build/admin/points.js:228
 msgid "Changed by hand"
 msgstr ""
 
 #: includes/class-points.php:201
-#: build/admin/points.js:227
+#: build/admin/points.js:228
 msgid "FluentCRM automation"
 msgstr ""
 
 #: includes/class-points.php:202
-#: build/admin/points.js:227
+#: build/admin/points.js:228
 msgid "Reward"
 msgstr ""
 
@@ -555,8 +561,8 @@ msgid "Deleting a contact, or a request to erase personal data, deletes it on th
 msgstr ""
 
 #: includes/class-privacy.php:135
-#: build/admin/community.js:2
-#: build/admin/points.js:227
+#: build/admin/community.js:3
+#: build/admin/points.js:228
 msgid "Site"
 msgstr ""
 
@@ -688,145 +694,145 @@ msgstr ""
 msgid "The update package does not have the expected folder. Update stopped."
 msgstr ""
 
-#. translators: %s: Field label.
-#: build/admin/community.js:1
-#: build/admin/points.js:226
+#. translators: Help text under the field that picks a member.
+#: build/admin/community.js:2
+#: build/admin/points.js:227
 msgid "Type two letters or more of a name or email."
 msgstr ""
 
-#: build/admin/community.js:1
+#: build/admin/community.js:2
 msgid "Members"
 msgstr ""
 
-#: build/admin/community.js:1
+#: build/admin/community.js:2
 msgid "Posts, 30 days"
 msgstr ""
 
-#: build/admin/community.js:1
+#: build/admin/community.js:2
 msgid "Comments, 30 days"
 msgstr ""
 
-#: build/admin/community.js:1
 #: build/admin/community.js:2
+#: build/admin/community.js:3
 msgid "Space or course"
 msgstr ""
 
-#: build/admin/community.js:1
+#: build/admin/community.js:2
 msgid "Kind"
 msgstr ""
 
-#: build/admin/community.js:1
+#: build/admin/community.js:2
 msgid "Privacy"
 msgstr ""
 
-#: build/admin/community.js:1
+#: build/admin/community.js:2
 msgid "Course"
 msgstr ""
 
-#: build/admin/community.js:1
+#: build/admin/community.js:2
 msgid "Space"
 msgstr ""
 
 #. translators: %d: number of spaces and courses.
-#: build/admin/community.js:2
+#: build/admin/community.js:3
 #, js-format
 msgid "%d spaces and courses found."
 msgstr ""
 
-#: build/admin/community.js:2
+#: build/admin/community.js:3
 msgid "A member’s spaces and courses"
 msgstr ""
 
-#: build/admin/community.js:2
-#: build/admin/points.js:226
+#: build/admin/community.js:3
 #: build/admin/points.js:227
+#: build/admin/points.js:228
 msgid "Member"
 msgstr ""
 
-#: build/admin/community.js:2
+#: build/admin/community.js:3
 msgid "None on the sharing sites."
 msgstr ""
 
-#: build/admin/community.js:2
+#: build/admin/community.js:3
 msgid "Role"
 msgstr ""
 
-#: build/admin/community.js:2
+#: build/admin/community.js:3
 msgid "Since"
 msgstr ""
 
-#: build/admin/community.js:2
+#: build/admin/community.js:3
 msgid "Refresh"
 msgstr ""
 
 #. translators: %s: date and time.
-#: build/admin/community.js:3
+#: build/admin/community.js:4
 #, js-format
 msgid "Figures of %s."
 msgstr ""
 
-#: build/admin/community.js:3
+#: build/admin/community.js:4
 msgid "No site shares its community activity yet: choose them in Settings, Community activity."
 msgstr ""
 
-#: build/admin/community.js:3
+#: build/admin/community.js:4
 msgid "FluentCommunity does not run on this site."
 msgstr ""
 
-#: build/admin/points.js:226
+#: build/admin/points.js:227
 msgid "Points earned"
 msgstr ""
 
-#: build/admin/points.js:226
+#: build/admin/points.js:227
 msgid "Points spent"
 msgstr ""
 
-#: build/admin/points.js:226
+#: build/admin/points.js:227
 msgid "Points held"
 msgstr ""
 
-#: build/admin/points.js:226
+#: build/admin/points.js:227
 msgid "Members with points"
 msgstr ""
 
-#: build/admin/points.js:226
+#: build/admin/points.js:227
 msgid "Rewards redeemed"
 msgstr ""
 
-#: build/admin/points.js:226
+#: build/admin/points.js:227
 msgid "Reason (kept in the history, and shown to the member)"
 msgstr ""
 
 #. translators: %s: the member's new balance.
-#: build/admin/points.js:227
+#: build/admin/points.js:228
 #, js-format
 msgid "Points saved. New balance: %s."
 msgstr ""
 
-#: build/admin/points.js:227
+#: build/admin/points.js:228
 msgid "The history could not be loaded."
 msgstr ""
 
-#: build/admin/points.js:227
+#: build/admin/points.js:228
 #: build/admin/settings.js:1
 msgid "Event"
 msgstr ""
 
-#: build/admin/points.js:227
+#: build/admin/points.js:228
 msgid "Note"
 msgstr ""
 
-#: build/admin/points.js:227
+#: build/admin/points.js:228
 msgid "Changed by"
 msgstr ""
 
 #. translators: %s: a member's name.
-#: build/admin/points.js:228
+#: build/admin/points.js:229
 #, js-format
 msgid "Showing %s only: show everyone"
 msgstr ""
 
-#: build/admin/points.js:228
+#: build/admin/points.js:229
 msgid "Showing one member: show everyone"
 msgstr ""
 

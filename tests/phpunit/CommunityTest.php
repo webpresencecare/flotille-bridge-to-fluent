@@ -119,6 +119,18 @@ class CommunityTest extends Bridge_TestCase {
 		$section = Community::section( array(), (object) array( 'user_id' => $member ) );
 		$this->assertStringContainsString( 'Hello garden', $section['content_html'] );
 
+		// "Date: activity" is its own entry for translators, apart from other texts with the same words.
+		add_filter(
+			'gettext_with_context_flotille-bridge-to-fluent',
+			static function ( $translation, $text, $context ) {
+				return '%1$s: %2$s' === $text && 'date and activity' === $context ? '%1$s | %2$s' : $translation;
+			},
+			10,
+			3
+		);
+		$section = Community::section( array(), (object) array( 'user_id' => $member ) );
+		$this->assertStringContainsString( ' | <a href="', $section['content_html'] );
+
 		Settings::update( array( 'community' => array( 'sites' => array( $site ) ) ) );
 		$summary = Community::summary( true );
 		$this->assertSame( 1, $summary['sites'][0]['members'] );

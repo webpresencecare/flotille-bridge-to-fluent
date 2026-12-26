@@ -51,10 +51,13 @@ export function MemberPicker( { value, onChange, label } ) {
 			__next40pxDefaultSize
 			__nextHasNoMarginBottom
 			label={ label }
-			help={ __(
-				'Type two letters or more of a name or email.',
-				'flotille-bridge-to-fluent'
-			) }
+			help={
+				/* translators: Help text under the field that picks a member. */
+				__(
+					'Type two letters or more of a name or email.',
+					'flotille-bridge-to-fluent'
+				)
+			}
 			value={ value ? String( value ) : null }
 			options={ options }
 			onFilterValueChange={ search }

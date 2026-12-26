@@ -132,7 +132,7 @@ final class Community {
 				$link  = '' !== $item['url'] ? '<a href="' . esc_url( $item['url'] ) . '" target="_blank" rel="noopener">' . esc_html( $what ) . '</a>' : esc_html( $what );
 				$html .= '<li>' . sprintf(
 					/* translators: 1: date, 2: a post or comment (a link). */
-					esc_html__( '%1$s: %2$s', 'flotille-bridge-to-fluent' ),
+					esc_html_x( '%1$s: %2$s', 'date and activity', 'flotille-bridge-to-fluent' ),
 					esc_html( Crm::local_date( $item['date'] ) ),
 					$link
 				) . ( '' !== $item['excerpt'] ? ' <span>' . esc_html( $item['excerpt'] ) . '</span>' : '' ) . '</li>';

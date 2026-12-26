@@ -239,7 +239,7 @@ final class Crm {
 		$text   = $labels[ $event ] ?? $event;
 		$note   = (string) $row['note'];
 		/* translators: 1: what earned or spent the points, 2: a note. */
-		return '' !== $note ? sprintf( __( '%1$s: %2$s', 'flotille-bridge-to-fluent' ), $text, $note ) : $text;
+		return '' !== $note ? sprintf( _x( '%1$s: %2$s', 'points event and note', 'flotille-bridge-to-fluent' ), $text, $note ) : $text;
 	}
 
 	/**
