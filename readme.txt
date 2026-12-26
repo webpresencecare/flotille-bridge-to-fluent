@@ -4,7 +4,7 @@ Tags: fluentcrm, points, rewards, fluentcommunity, multisite
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 8.4
-Stable tag: 0.2.6
+Stable tag: 0.2.7
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -38,6 +38,9 @@ For each change of a member's points the plugin keeps their account, the points,
 Deleting the plugin keeps the points history and the settings unless "Delete data on uninstall" is on in its settings. Coupons and copied contacts belong to FluentCart and FluentCRM and stay.
 
 == Changelog ==
+
+= 0.2.7 =
+* French translation (fr_FR): every text of the plugin, in the release zip. No change in behavior.
 
 = 0.2.6 =
 * Settings, Contacts: the help text under "Deletions reach the other sites" now gives the rule the plugin has followed since 0.2.2: a contact deleted on another site is deleted on the CRM site only when the contact there has that site's tag and no other site's tag. No change in behavior.
