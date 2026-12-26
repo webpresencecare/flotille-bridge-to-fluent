@@ -199,10 +199,11 @@ final class Rewards {
 	 */
 	private static function email( WP_User $user, array $reward, array $coupon ): bool {
 		$points = Settings::all()['points'];
-		$expiry = $coupon['end'] > 0
+		$expiry = '';
+		if ( $coupon['end'] > 0 ) {
 			/* translators: %s: a date. */
-			? sprintf( __( 'It can be used until %s.', 'flotille-bridge-to-fluent' ), wp_date( (string) get_option( 'date_format' ), $coupon['end'] ) )
-			: '';
+			$expiry = sprintf( __( 'It can be used until %s.', 'flotille-bridge-to-fluent' ), wp_date( (string) get_option( 'date_format' ), $coupon['end'] ) );
+		}
 		$replace = array(
 			'{name}'   => '' !== $user->first_name ? $user->first_name : $user->display_name,
 			'{code}'   => $coupon['code'],

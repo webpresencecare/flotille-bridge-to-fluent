@@ -1015,7 +1015,7 @@ function App() {
 							'flotille-bridge-to-fluent'
 						) }
 						help={ __(
-							'A contact deleted on the CRM site is deleted on every site; one deleted on a site is deleted on the CRM site once no other site has it (contacts that signed up on the CRM site itself stay). Erase Personal Data then deletes the person on every site. Unsubscribes, bounces and complaints on the CRM site always reach every site.',
+							'A contact deleted on the CRM site is deleted on every other site. A contact deleted on another site is deleted on the CRM site only when the contact there has that site’s tag (“Site: …”) and no other site’s tag: with another site’s tag on it, only that site’s tag is removed, and without that site’s tag nothing changes. Before switching this on, give the CRM site’s own tag to every contact there that you want to keep. Erase Personal Data then deletes the person on every site. Unsubscribes, bounces and complaints on the CRM site always reach every site.',
 							'flotille-bridge-to-fluent'
 						) }
 						checked={ data.contacts.deletions }

@@ -3,7 +3,7 @@
  * Plugin Name:       Flotille Bridge to Fluent - Integrations for Fluent Plugins
  * Plugin URI:        https://www.webpresencecare.com/plugins
  * Description:       Points for members, community activity in FluentCRM and network tools for the Fluent plugins.
- * Version:           0.2.5
+ * Version:           0.2.6
  * Requires at least: 7.2
  * Requires PHP:      8.4
  * Author:            Patricia BT
@@ -26,7 +26,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FLOTILLE_BRIDGE_TO_FLUENT_VERSION', '0.2.5' );
+define( 'FLOTILLE_BRIDGE_TO_FLUENT_VERSION', '0.2.6' );
 define( 'FLOTILLE_BRIDGE_TO_FLUENT_FILE', __FILE__ );
 define( 'FLOTILLE_BRIDGE_TO_FLUENT_DIR', __DIR__ );
 

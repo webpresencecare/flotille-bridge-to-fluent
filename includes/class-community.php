@@ -124,10 +124,11 @@ final class Community {
 			}
 			$html .= '<h3>' . esc_html( Rest::site_name( $site ) ) . '</h3><ul>';
 			foreach ( $items as $item ) {
-				$what = 'comment' === $item['kind']
+				$what = $item['title'];
+				if ( 'comment' === $item['kind'] ) {
 					/* translators: %s: title of the post commented on. */
-					? sprintf( __( 'Comment on “%s”', 'flotille-bridge-to-fluent' ), $item['title'] )
-					: $item['title'];
+					$what = sprintf( __( 'Comment on “%s”', 'flotille-bridge-to-fluent' ), $item['title'] );
+				}
 				$link  = '' !== $item['url'] ? '<a href="' . esc_url( $item['url'] ) . '" target="_blank" rel="noopener">' . esc_html( $what ) . '</a>' : esc_html( $what );
 				$html .= '<li>' . sprintf(
 					/* translators: 1: date, 2: a post or comment (a link). */

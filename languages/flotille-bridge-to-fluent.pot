@@ -1,0 +1,1209 @@
+# Copyright (C) 2026 Patricia BT
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-26T06:04:03+01:00\n"
+"Project-Id-Version: Flotille Bridge to Fluent - Integrations for Fluent Plugins 0.2.6\n"
+"Report-Msgid-Bugs-To: https://github.com/webpresencecare/flotille-bridge-to-fluent/issues\n"
+"X-Domain: flotille-bridge-to-fluent\n"
+"X-Generator: WP-CLI 3.1.0-alpha-909b036\n"
+
+#. Plugin Name of the plugin
+#: flotille-bridge-to-fluent.php:3
+msgid "Flotille Bridge to Fluent - Integrations for Fluent Plugins"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: flotille-bridge-to-fluent.php:4
+msgid "https://www.webpresencecare.com/plugins"
+msgstr ""
+
+#. Description of the plugin
+#: flotille-bridge-to-fluent.php:5
+msgid "Points for members, community activity in FluentCRM and network tools for the Fluent plugins."
+msgstr ""
+
+#. Author of the plugin
+#: flotille-bridge-to-fluent.php:9
+msgid "Patricia BT"
+msgstr ""
+
+#. Author URI of the plugin
+#: flotille-bridge-to-fluent.php:10
+msgid "https://patriciabt.com"
+msgstr ""
+
+#: includes/class-account.php:94
+#: includes/class-admin.php:80
+#: includes/class-crm-add-points.php:46
+#: includes/class-crm-add-points.php:71
+#: includes/class-crm-redeemed-trigger.php:47
+#: includes/class-crm.php:60
+#: includes/class-crm.php:63
+#: includes/class-crm.php:110
+#: includes/class-crm.php:219
+#: includes/class-crm.php:306
+#: includes/class-privacy.php:72
+#: includes/class-privacy.php:87
+#: includes/class-privacy.php:119
+#: includes/class-privacy.php:127
+#: build/admin/points.js:227
+#: build/admin/settings.js:1
+#: build/admin/settings.js:3
+msgid "Points"
+msgstr ""
+
+#: includes/class-account.php:101
+#: includes/class-admin.php:82
+#: build/admin/settings.js:3
+msgid "Community"
+msgstr ""
+
+#: includes/class-account.php:107
+#: build/admin/settings.js:3
+msgid "Email preferences"
+msgstr ""
+
+#: includes/class-account.php:113
+#: build/admin/settings.js:3
+msgid "Affiliate"
+msgstr ""
+
+#: includes/class-account.php:146
+msgid "You have not joined any space or course yet."
+msgstr ""
+
+#: includes/class-account.php:154
+msgid "Go to the community"
+msgstr ""
+
+#: includes/class-account.php:156
+msgid "Your community profile"
+msgstr ""
+
+#: includes/class-account.php:160
+msgid "You have not joined any space or course here yet."
+msgstr ""
+
+#: includes/class-account.php:169
+msgid "course"
+msgstr ""
+
+#: includes/class-account.php:169
+msgid "space"
+msgstr ""
+
+#: includes/class-account.php:213
+msgid "My account"
+msgstr ""
+
+#: includes/class-account.php:216
+msgid "My points"
+msgstr ""
+
+#: includes/class-admin.php:84
+#: includes/class-admin.php:109
+#: build/blocks/points/index.js:1
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:121
+msgid "This screen needs JavaScript."
+msgstr ""
+
+#: includes/class-blocks.php:77
+msgid "Log in to see your points."
+msgstr ""
+
+#. translators: %s: a number of points.
+#: includes/class-blocks.php:83
+#, php-format
+msgid "Your points: %s"
+msgstr ""
+
+#: includes/class-blocks.php:105
+msgid "Here is your code. Enter it at checkout."
+msgstr ""
+
+#: includes/class-blocks.php:106
+msgid "Here is your code. It is also on its way to your email. Enter it at checkout."
+msgstr ""
+
+#: includes/class-blocks.php:107
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-blocks.php:137
+#: build/admin/settings.js:3
+msgid "Rewards"
+msgstr ""
+
+#: includes/class-blocks.php:144
+msgid "Rewards are redeemed on the shop site."
+msgstr ""
+
+#. translators: %s: a number of points.
+#: includes/class-blocks.php:158
+#, php-format
+msgid "%s point"
+msgid_plural "%s points"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-blocks.php:169
+msgid "Redeem"
+msgstr ""
+
+#. translators: %s: a number of points, for example "500 points".
+#: includes/class-blocks.php:171
+#, php-format
+msgid "Spend %s?"
+msgstr ""
+
+#: includes/class-blocks.php:172
+msgid "Confirm"
+msgstr ""
+
+#: includes/class-blocks.php:173
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-blocks.php:196
+msgid "Recent points"
+msgstr ""
+
+#: includes/class-blocks.php:198
+#: includes/class-crm.php:217
+msgid "No points yet."
+msgstr ""
+
+#. translators: 1: reward, 2: coupon code.
+#: includes/class-blocks.php:224
+#, php-format
+msgid "%1$s (code %2$s)"
+msgstr ""
+
+#: includes/class-community.php:53
+#: includes/class-community.php:112
+#: build/admin/settings.js:3
+msgid "Community activity"
+msgstr ""
+
+#: includes/class-community.php:115
+msgid "This contact has no account on the website."
+msgstr ""
+
+#. translators: %s: title of the post commented on.
+#: includes/class-community.php:130
+#, php-format
+msgid "Comment on “%s”"
+msgstr ""
+
+#. translators: 1: date, 2: a post or comment (a link).
+#. translators: 1: what earned or spent the points, 2: a note.
+#: includes/class-community.php:135
+#: includes/class-crm.php:242
+#, php-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: includes/class-community.php:142
+msgid "No posts or comments yet."
+msgstr ""
+
+#. translators: %s: a site's name.
+#: includes/class-contacts.php:172
+#, php-format
+msgid "Site: %s"
+msgstr ""
+
+#: includes/class-contacts.php:363
+msgid "Copying contacts is switched off."
+msgstr ""
+
+#: includes/class-contacts.php:366
+msgid "FluentCRM does not run on this site or on the CRM site."
+msgstr ""
+
+#: includes/class-contacts.php:397
+msgid "FluentCRM contacts of the network"
+msgstr ""
+
+#: includes/class-crm-add-points.php:47
+#: includes/class-crm-add-points.php:66
+msgid "Remove points"
+msgstr ""
+
+#: includes/class-crm-add-points.php:47
+#: includes/class-crm-add-points.php:66
+msgid "Add points"
+msgstr ""
+
+#: includes/class-crm-add-points.php:49
+msgid "Remove points from the contact (never below zero)."
+msgstr ""
+
+#: includes/class-crm-add-points.php:50
+msgid "Add points to the contact."
+msgstr ""
+
+#: includes/class-crm-add-points.php:67
+msgid "Only contacts with an account on the website have points."
+msgstr ""
+
+#: includes/class-crm-add-points.php:75
+msgid "Note in the points history"
+msgstr ""
+
+#: includes/class-crm-add-points.php:76
+msgid "Optional"
+msgstr ""
+
+#: includes/class-crm-redeemed-trigger.php:48
+#: includes/class-crm-redeemed-trigger.php:83
+msgid "Points redeemed"
+msgstr ""
+
+#: includes/class-crm-redeemed-trigger.php:49
+msgid "Starts when a member spends points on a reward. The coupon code is {{bridge_points.last_coupon}}."
+msgstr ""
+
+#: includes/class-crm-redeemed-trigger.php:84
+msgid "Starts when a member spends points on a reward."
+msgstr ""
+
+#: includes/class-crm-redeemed-trigger.php:90
+msgid "Subscription status of a new contact"
+msgstr ""
+
+#: includes/class-crm-redeemed-trigger.php:108
+msgid "Run again for each reward"
+msgstr ""
+
+#: includes/class-crm.php:65
+#: includes/class-crm.php:310
+msgid "Points balance"
+msgstr ""
+
+#: includes/class-crm.php:66
+msgid "Last reward coupon code"
+msgstr ""
+
+#: includes/class-crm.php:112
+msgid "This contact has no account on the website, so no points."
+msgstr ""
+
+#: includes/class-crm.php:118
+#: includes/class-crm.php:119
+#: build/admin/points.js:226
+#: build/admin/points.js:227
+msgid "Adjust points"
+msgstr ""
+
+#: includes/class-crm.php:120
+#: build/admin/points.js:227
+msgid "Save"
+msgstr ""
+
+#: includes/class-crm.php:124
+#: build/admin/points.js:226
+msgid "Points to add (a minus sign removes them)"
+msgstr ""
+
+#: includes/class-crm.php:129
+msgid "Reason (kept in the history)"
+msgstr ""
+
+#: includes/class-crm.php:153
+msgid "Points saved."
+msgstr ""
+
+#: includes/class-crm.php:172
+msgid "This member does not exist."
+msgstr ""
+
+#: includes/class-crm.php:175
+msgid "Enter a number of points between -100000 and 100000, other than 0."
+msgstr ""
+
+#: includes/class-crm.php:178
+msgid "Enter a reason."
+msgstr ""
+
+#: includes/class-crm.php:190
+msgid "The points could not be saved. Please try again."
+msgstr ""
+
+#. translators: %s: a number of points.
+#: includes/class-crm.php:212
+#, php-format
+msgid "Balance: %s point"
+msgid_plural "Balance: %s points"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-crm.php:219
+#: includes/class-privacy.php:123
+#: build/admin/points.js:227
+msgid "Date"
+msgstr ""
+
+#: includes/class-crm.php:219
+#: includes/class-privacy.php:131
+msgid "What"
+msgstr ""
+
+#: includes/class-crm.php:225
+msgid "Whole history"
+msgstr ""
+
+#: includes/class-ledger.php:244
+msgid "Nothing to spend."
+msgstr ""
+
+#: includes/class-ledger.php:250
+msgid "You do not have enough points."
+msgstr ""
+
+#: includes/class-ledger.php:262
+msgid "Another change to your points is under way. Please try again in a moment."
+msgstr ""
+
+#: includes/class-points-affiliate.php:68
+msgid "Referral rejected."
+msgstr ""
+
+#: includes/class-points-affiliate.php:78
+msgid "Referral deleted."
+msgstr ""
+
+#: includes/class-points-affiliate.php:100
+msgid "Referral partly refunded."
+msgstr ""
+
+#: includes/class-points-cart.php:66
+msgid "Order refunded."
+msgstr ""
+
+#: includes/class-points-cart.php:79
+msgid "Order partly refunded."
+msgstr ""
+
+#: includes/class-points-community.php:69
+msgid "Left the space."
+msgstr ""
+
+#: includes/class-points-community.php:91
+msgid "Left the course."
+msgstr ""
+
+#: includes/class-points-community.php:113
+msgid "Lesson marked incomplete."
+msgstr ""
+
+#: includes/class-points-community.php:147
+msgid "Post deleted."
+msgstr ""
+
+#: includes/class-points-community.php:170
+msgid "Comment deleted."
+msgstr ""
+
+#: includes/class-points-community.php:198
+msgid "Like removed."
+msgstr ""
+
+#: includes/class-points-community.php:238
+msgid "Unfollowed."
+msgstr ""
+
+#: includes/class-points.php:120
+msgid "Creates an account"
+msgstr ""
+
+#: includes/class-points.php:122
+msgid "Once per member."
+msgstr ""
+
+#: includes/class-points.php:125
+msgid "Joins a space"
+msgstr ""
+
+#: includes/class-points.php:127
+msgid "Leaving the space takes the points back."
+msgstr ""
+
+#: includes/class-points.php:130
+msgid "Enrolls in a course"
+msgstr ""
+
+#: includes/class-points.php:132
+msgid "Leaving the course takes the points back."
+msgstr ""
+
+#: includes/class-points.php:135
+msgid "Completes a lesson"
+msgstr ""
+
+#: includes/class-points.php:137
+msgid "Marking it incomplete again takes the points back."
+msgstr ""
+
+#: includes/class-points.php:140
+msgid "Completes a course"
+msgstr ""
+
+#: includes/class-points.php:142
+msgid "Once per course."
+msgstr ""
+
+#: includes/class-points.php:145
+msgid "Writes a post"
+msgstr ""
+
+#: includes/class-points.php:147
+msgid "Deleting the post takes the points back."
+msgstr ""
+
+#: includes/class-points.php:150
+msgid "Writes a comment"
+msgstr ""
+
+#: includes/class-points.php:152
+msgid "Deleting the comment takes the points back."
+msgstr ""
+
+#: includes/class-points.php:155
+msgid "Gets a like on a post"
+msgstr ""
+
+#: includes/class-points.php:157
+msgid "For the author; removing the like takes the points back. Own likes never count."
+msgstr ""
+
+#: includes/class-points.php:160
+msgid "Votes in a poll"
+msgstr ""
+
+#: includes/class-points.php:162
+msgid "Once per poll."
+msgstr ""
+
+#: includes/class-points.php:165
+msgid "Follows a member"
+msgstr ""
+
+#: includes/class-points.php:167
+msgid "Unfollowing takes the points back."
+msgstr ""
+
+#: includes/class-points.php:170
+msgid "Brings a paid referral"
+msgstr ""
+
+#: includes/class-points.php:172
+msgid "For the affiliate, when the commission is due. A rejected or deleted referral takes the points back; a partial refund takes back its share."
+msgstr ""
+
+#: includes/class-points.php:175
+msgid "Pays an order (points per currency unit)"
+msgstr ""
+
+#: includes/class-points.php:177
+msgid "Points for each whole unit paid (1 point per euro, for example). Refunds take back their share."
+msgstr ""
+
+#: includes/class-points.php:180
+msgid "Sends a form"
+msgstr ""
+
+#: includes/class-points.php:182
+msgid "Logged-in members only. Choose the forms below, or leave empty for all."
+msgstr ""
+
+#: includes/class-points.php:200
+#: build/admin/points.js:227
+msgid "Changed by hand"
+msgstr ""
+
+#: includes/class-points.php:201
+#: build/admin/points.js:227
+msgid "FluentCRM automation"
+msgstr ""
+
+#: includes/class-points.php:202
+#: build/admin/points.js:227
+msgid "Reward"
+msgstr ""
+
+#: includes/class-privacy.php:54
+msgid "Members with an account collect points for actions in the community, referrals, orders and forms. For each change of points this website keeps the member’s account, the points, what earned or spent them, a note when an administrator changed them, the code of a reward coupon, the site and the time. Members see their own points; administrators of the network see everyone’s. The history is deleted with the member’s account, or on request."
+msgstr ""
+
+#: includes/class-privacy.php:55
+msgid "If the network copies contacts between its sites’ mailing lists, a contact added on one site (email address, name, subscription status) is also added to the main mailing list, tagged with that site. Unsubscribing from the main mailing list also unsubscribes from the sites’ lists."
+msgstr ""
+
+#: includes/class-privacy.php:57
+msgid "Deleting a contact, or a request to erase personal data, deletes it on the other sites too."
+msgstr ""
+
+#: includes/class-privacy.php:135
+#: build/admin/community.js:2
+#: build/admin/points.js:227
+msgid "Site"
+msgstr ""
+
+#: includes/class-rest.php:223
+msgid "Points are switched off."
+msgstr ""
+
+#: includes/class-rewards.php:58
+msgid "This reward does not exist."
+msgstr ""
+
+#: includes/class-rewards.php:61
+msgid "Rewards cannot be redeemed on this site."
+msgstr ""
+
+#: includes/class-rewards.php:70
+msgid "The coupon could not be made: points given back."
+msgstr ""
+
+#. translators: %s: a percentage, for example 20.
+#: includes/class-rewards.php:112
+#, php-format
+msgid "%s%% off"
+msgstr ""
+
+#. translators: %s: an amount in the shop's currency, for example 10.00.
+#: includes/class-rewards.php:115
+#, php-format
+msgid "%s off"
+msgstr ""
+
+#. translators: 1: reward, 2: member's display name.
+#: includes/class-rewards.php:135
+#, php-format
+msgid "Points reward: %1$s for %2$s"
+msgstr ""
+
+#: includes/class-rewards.php:166
+#: includes/class-rewards.php:170
+msgid "The coupon could not be made."
+msgstr ""
+
+#. translators: %s: a date.
+#: includes/class-rewards.php:205
+#, php-format
+msgid "It can be used until %s."
+msgstr ""
+
+#. translators: 1: REST route, 2: what is wrong.
+#: includes/class-routes.php:111
+#, php-format
+msgid "The route %1$s is not registered: %2$s"
+msgstr ""
+
+#: includes/class-routes.php:149
+msgid "give a policy, not a permission_callback."
+msgstr ""
+
+#: includes/class-routes.php:153
+msgid "every endpoint needs a known policy."
+msgstr ""
+
+#: includes/class-routes.php:156
+msgid "a public or logged_in endpoint needs a reason."
+msgstr ""
+
+#: includes/class-routes.php:159
+msgid "an edit_item endpoint needs the post type of its items."
+msgstr ""
+
+#: includes/class-routes.php:162
+msgid "refine must be callable."
+msgstr ""
+
+#. translators: %s: REST route.
+#: includes/class-routes.php:249
+#, php-format
+msgid "The route %s was registered without Routes::rest() and has been removed."
+msgstr ""
+
+#: includes/class-routes.php:349
+msgid "An ajax action needs a capability and a name of lowercase letters, digits and underscores."
+msgstr ""
+
+#: includes/class-settings.php:111
+msgid "Your discount code"
+msgstr ""
+
+#: includes/class-settings.php:120
+msgid ""
+"Hello {name},\n"
+"\n"
+"Thank you for taking part. Here is your discount code for {reward}:\n"
+"\n"
+"{code}\n"
+"\n"
+"Enter it at checkout. {expiry}"
+msgstr ""
+
+#: includes/class-updater.php:297
+msgid "This update package belongs to another plugin. Update stopped."
+msgstr ""
+
+#: includes/class-updater.php:305
+msgid "This update package is not the latest release of the plugin. Check for updates again."
+msgstr ""
+
+#: includes/class-updater.php:313
+msgid "The update package could not be downloaded from GitHub."
+msgstr ""
+
+#. translators: 1: plugin name, 2: WordPress version the new version needs, 3: WordPress version of the site.
+#: includes/class-updater.php:337
+#, php-format
+msgid "%1$s was not updated: the new version needs WordPress %2$s, and this site runs WordPress %3$s."
+msgstr ""
+
+#. translators: 1: plugin name, 2: PHP version the new version needs, 3: PHP version of the server.
+#: includes/class-updater.php:349
+#, php-format
+msgid "%1$s was not updated: the new version needs PHP %2$s, and this server runs PHP %3$s."
+msgstr ""
+
+#: includes/class-updater.php:416
+msgid "The update package does not match its published checksum. Update stopped."
+msgstr ""
+
+#: includes/class-updater.php:419
+msgid "The update package does not have the expected folder. Update stopped."
+msgstr ""
+
+#. translators: %s: Field label.
+#: build/admin/community.js:1
+#: build/admin/points.js:226
+msgid "Type two letters or more of a name or email."
+msgstr ""
+
+#: build/admin/community.js:1
+msgid "Members"
+msgstr ""
+
+#: build/admin/community.js:1
+msgid "Posts, 30 days"
+msgstr ""
+
+#: build/admin/community.js:1
+msgid "Comments, 30 days"
+msgstr ""
+
+#: build/admin/community.js:1
+#: build/admin/community.js:2
+msgid "Space or course"
+msgstr ""
+
+#: build/admin/community.js:1
+msgid "Kind"
+msgstr ""
+
+#: build/admin/community.js:1
+msgid "Privacy"
+msgstr ""
+
+#: build/admin/community.js:1
+msgid "Course"
+msgstr ""
+
+#: build/admin/community.js:1
+msgid "Space"
+msgstr ""
+
+#. translators: %d: number of spaces and courses.
+#: build/admin/community.js:2
+#, js-format
+msgid "%d spaces and courses found."
+msgstr ""
+
+#: build/admin/community.js:2
+msgid "A member’s spaces and courses"
+msgstr ""
+
+#: build/admin/community.js:2
+#: build/admin/points.js:226
+#: build/admin/points.js:227
+msgid "Member"
+msgstr ""
+
+#: build/admin/community.js:2
+msgid "None on the sharing sites."
+msgstr ""
+
+#: build/admin/community.js:2
+msgid "Role"
+msgstr ""
+
+#: build/admin/community.js:2
+msgid "Since"
+msgstr ""
+
+#: build/admin/community.js:2
+msgid "Refresh"
+msgstr ""
+
+#. translators: %s: date and time.
+#: build/admin/community.js:3
+#, js-format
+msgid "Figures of %s."
+msgstr ""
+
+#: build/admin/community.js:3
+msgid "No site shares its community activity yet: choose them in Settings, Community activity."
+msgstr ""
+
+#: build/admin/community.js:3
+msgid "FluentCommunity does not run on this site."
+msgstr ""
+
+#: build/admin/points.js:226
+msgid "Points earned"
+msgstr ""
+
+#: build/admin/points.js:226
+msgid "Points spent"
+msgstr ""
+
+#: build/admin/points.js:226
+msgid "Points held"
+msgstr ""
+
+#: build/admin/points.js:226
+msgid "Members with points"
+msgstr ""
+
+#: build/admin/points.js:226
+msgid "Rewards redeemed"
+msgstr ""
+
+#: build/admin/points.js:226
+msgid "Reason (kept in the history, and shown to the member)"
+msgstr ""
+
+#. translators: %s: the member's new balance.
+#: build/admin/points.js:227
+#, js-format
+msgid "Points saved. New balance: %s."
+msgstr ""
+
+#: build/admin/points.js:227
+msgid "The history could not be loaded."
+msgstr ""
+
+#: build/admin/points.js:227
+#: build/admin/settings.js:1
+msgid "Event"
+msgstr ""
+
+#: build/admin/points.js:227
+msgid "Note"
+msgstr ""
+
+#: build/admin/points.js:227
+msgid "Changed by"
+msgstr ""
+
+#. translators: %s: a member's name.
+#: build/admin/points.js:228
+#, js-format
+msgid "Showing %s only: show everyone"
+msgstr ""
+
+#: build/admin/points.js:228
+msgid "Showing one member: show everyone"
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Most per day (0: no limit)"
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Most per day"
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "No rewards yet: members can collect points but not spend them."
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Name"
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Empty: the discount, for example “20% off”."
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Cost in points"
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Discount"
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Percentage"
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Fixed amount"
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Percent off"
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Amount off (shop currency)"
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Valid for (days, 0: no end)"
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Remove"
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Add a reward"
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Copy the existing contacts of a site"
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "New and changed contacts are copied on their own; this copies those already there."
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Save the settings with Contacts switched on first."
+msgstr ""
+
+#: build/admin/settings.js:1
+msgid "Choose a site"
+msgstr ""
+
+#. translators: 1: contacts copied so far, 2: all contacts of the site.
+#: build/admin/settings.js:2
+#, js-format
+msgid "%1$d of %2$d copied…"
+msgstr ""
+
+#. translators: 1: contacts copied, 2: all contacts of the site.
+#: build/admin/settings.js:3
+#, js-format
+msgid "Done: %1$d of %2$d contacts copied."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Copy existing contacts"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Parts"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Members earn points for the events below and spend them on rewards. Also adds a Points section, smart codes, automation steps and a condition to FluentCRM."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Account page"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Adds tabs to FluentCart’s account page, so members find everything in one place, and a “My account” link to FluentCommunity’s menu."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "FluentCommunity dates"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Real dates instead of “3 days ago” in FluentCommunity."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "A Community activity section on FluentCRM contacts, and the Community screen."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Subsite contacts to the main CRM"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Contacts added or changed in a subsite’s FluentCRM are added or updated in the CRM site’s FluentCRM, tagged with their site."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Points for each event"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Fluent Forms: form IDs that give points"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Separated by commas. Empty: every form."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Count referrals with zero commission"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "For a points-only programme at 0%: FluentAffiliate skips referrals worth nothing unless this is on."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Each reward is a single-use FluentCart coupon for the member’s email only."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Shop site"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "The site where FluentCart runs: rewards are redeemed there, with the Points block."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "The main site"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Points page"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "A page of the shop site with the Points block, for sites without FluentCart’s account page: FluentCommunity’s menu then gets a “My points” link to it. Changed the shop site? Save first, then choose its page."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "None"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Email the coupon code"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Off: send your own email with a FluentCRM automation (trigger “Points redeemed”, smart code {{bridge_points.last_coupon}})."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Subject"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Text"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Empty: the text shown in grey, in each member’s language. Placeholders: {name}, {code}, {reward}, {expiry}."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Tabs added to FluentCart’s account page (FluentCart, Settings, Pages), on the shop site. A tab shows only where its plugin runs."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Balance, rewards to redeem and recent points (when Points is on)."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Spaces and courses on this site and the sites that share their activity, with links to the community and the member’s profile."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "FluentCRM’s own form: name, mailing lists, unsubscribe."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "FluentAffiliate’s portal: referral link and referrals, or the form to join."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Dates"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "“3 hours ago” while recent, then the date"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Always the date"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Show the date after (hours)"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "168: one week. 720: 30 days."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Date format"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Empty: FluentCommunity’s own format. Otherwise a dayjs format, for example D MMM YYYY, HH:mm."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Posts and comments listed on a contact, per site"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Sites that share their community activity"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Their members’ posts and comments show on contacts of the other sites, and their figures on the Community screen. A site always shows its own activity on its own contacts."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Contacts"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "CRM site"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "The site whose FluentCRM receives every other site’s contacts."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Status on the CRM site"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Overview only: copied contacts are transactional on the CRM site, so they never receive its marketing emails, unless they have a consent tag or list on their site. Unsubscribes, bounces and complaints are always copied."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Same as on their site"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Overview only, unless they consent"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Consent tags or lists (slugs)"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Separated by commas, for example global-news. A contact with one of these tags or lists on their site keeps their status on the CRM site."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Lists on the CRM site (slugs)"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Separated by commas. Every copied contact joins these lists; a missing list is made."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Deletions reach the other sites"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "A contact deleted on the CRM site is deleted on every other site. A contact deleted on another site is deleted on the CRM site only when the contact there has that site’s tag (“Site: …”) and no other site’s tag: with another site’s tag on it, only that site’s tag is removed, and without that site’s tag nothing changes. Before switching this on, give the CRM site’s own tag to every contact there that you want to keep. Erase Personal Data then deletes the person on every site. Unsubscribes, bounces and complaints on the CRM site always reach every site."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Uninstall"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Delete data on uninstall"
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "When the plugin is deleted, also delete the points history and these settings. Off: they stay in the database."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Settings saved."
+msgstr ""
+
+#: build/admin/settings.js:3
+msgid "Save changes"
+msgstr ""
+
+#: build/blocks/points/index.js:1
+msgid "Show rewards"
+msgstr ""
+
+#: build/blocks/points/index.js:1
+msgid "Only on the shop site, where rewards can be redeemed."
+msgstr ""
+
+#: build/blocks/points/index.js:1
+msgid "Show history"
+msgstr ""
+
+#: build/blocks/points/index.js:1
+msgid "History entries"
+msgstr ""
+
+#: build/blocks/points/index.js:1
+msgid "Your points: 350 (preview)"
+msgstr ""
+
+#: build/blocks/points/index.js:1
+msgid "Each member sees their own balance here, the rewards they can redeem and their recent points."
+msgstr ""
+
+#: build/blocks/points/block.json
+msgctxt "block title"
+msgid "Points"
+msgstr ""
+
+#: build/blocks/points/block.json
+msgctxt "block description"
+msgid "The logged-in member's points: balance, rewards to redeem and recent history. Visitors see a link to log in."
+msgstr ""
+
+#: build/blocks/points/block.json
+msgctxt "block keyword"
+msgid "points"
+msgstr ""
+
+#: build/blocks/points/block.json
+msgctxt "block keyword"
+msgid "rewards"
+msgstr ""
+
+#: build/blocks/points/block.json
+msgctxt "block keyword"
+msgid "loyalty"
+msgstr ""
+
+#: build/blocks/points/block.json
+msgctxt "block keyword"
+msgid "coupon"
+msgstr ""
