@@ -1,6 +1,6 @@
 {
   "name": "flotille-bridge-to-fluent",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "private": true,
   "description": "Flotille Bridge to Fluent: the Points block, the admin screens and the FluentCommunity dates script.",
   "license": "GPL-2.0-or-later",

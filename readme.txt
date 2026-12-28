@@ -4,7 +4,7 @@ Tags: fluentcrm, points, rewards, fluentcommunity, multisite
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 8.4
-Stable tag: 0.2.8
+Stable tag: 0.2.9
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -38,6 +38,9 @@ For each change of a member's points the plugin keeps their account, the points,
 Deleting the plugin keeps the points history and the settings unless "Delete data on uninstall" is on in its settings. Coupons and copied contacts belong to FluentCart and FluentCRM and stay.
 
 == Changelog ==
+
+= 0.2.9 =
+* Ready for PHP 8.6: an internal constant has a new name, because PHP 8.6 reports the old one as deprecated. No change in behavior.
 
 = 0.2.8 =
 * Translations: a text that was one entry with two meanings is now two entries for translators, and every hint for translators describes its own text. No change in behavior.
