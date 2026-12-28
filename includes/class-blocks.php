@@ -87,7 +87,7 @@ final class Blocks {
 				'balance'         => $balance,
 				'balanceTemplate' => $template,
 				'locale'          => str_replace( '_', '-', determine_locale() ),
-				'url'             => rest_url( Routes::NAMESPACE . '/points/redeem' ),
+				'url'             => rest_url( Routes::REST_NAMESPACE . '/points/redeem' ),
 				'nonce'           => wp_create_nonce( 'wp_rest' ),
 				'busy'            => false,
 				'message'         => '',

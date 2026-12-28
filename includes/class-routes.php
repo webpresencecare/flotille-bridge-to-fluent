@@ -45,7 +45,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 final class Routes {
 
 	/** The plugin's REST namespace. */
-	public const NAMESPACE = 'flotille-bridge-to-fluent/v1';
+	public const REST_NAMESPACE = 'flotille-bridge-to-fluent/v1';
 
 	/** Prefix of the plugin's admin-ajax actions. */
 	public const AJAX_PREFIX = 'flotille_bridge_to_fluent_';
@@ -109,7 +109,7 @@ final class Routes {
 						sprintf(
 							/* translators: 1: REST route, 2: what is wrong. */
 							__( 'The route %1$s is not registered: %2$s', 'flotille-bridge-to-fluent' ),
-							'/' . self::NAMESPACE . $route,
+							'/' . self::REST_NAMESPACE . $route,
 							$problem
 						)
 					),
@@ -126,9 +126,9 @@ final class Routes {
 			unset( $endpoint['policy'], $endpoint['reason'], $endpoint['type'], $endpoint['refine'] );
 			$endpoint['permission_callback'] = static fn( WP_REST_Request $request ) => self::allows( $policy, $request, $type, $refine );
 			$registered[]                    = $endpoint;
-			$declared[]                      = self::record( 'rest', '/' . self::NAMESPACE . $route, $methods, $policy, $reason );
+			$declared[]                      = self::record( 'rest', '/' . self::REST_NAMESPACE . $route, $methods, $policy, $reason );
 		}
-		if ( ! $registered || ! register_rest_route( self::NAMESPACE, $route, $registered ) ) {
+		if ( ! $registered || ! register_rest_route( self::REST_NAMESPACE, $route, $registered ) ) {
 			return false;
 		}
 		foreach ( $declared as $entry ) {
@@ -234,7 +234,7 @@ final class Routes {
 			return $endpoints;
 		}
 		$declared = array_column( self::declared( 'rest' ), 'route', 'route' );
-		$prefix   = '/' . self::NAMESPACE;
+		$prefix   = '/' . self::REST_NAMESPACE;
 		foreach ( array_keys( $endpoints ) as $route ) {
 			$route = (string) $route;
 			if ( $prefix === $route || ! str_starts_with( $route, $prefix . '/' ) || isset( $declared[ $route ] ) ) {

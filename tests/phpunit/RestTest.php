@@ -23,7 +23,7 @@ class RestTest extends Bridge_TestCase {
 	 * @return WP_REST_Response
 	 */
 	private function call( string $method, string $route, array $params = array() ): WP_REST_Response {
-		$request = new WP_REST_Request( $method, '/' . Routes::NAMESPACE . $route );
+		$request = new WP_REST_Request( $method, '/' . Routes::REST_NAMESPACE . $route );
 		if ( 'GET' === $method ) {
 			$request->set_query_params( $params );
 		} else {

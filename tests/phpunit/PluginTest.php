@@ -59,7 +59,7 @@ class PluginTest extends Bridge_TestCase {
 		$this->assertTrue( WP_Block_Type_Registry::get_instance()->is_registered( 'flotille-bridge-to-fluent/points' ) );
 		$routes = rest_get_server()->get_routes();
 		foreach ( array( 'points/redeem', 'points/entries', 'points/adjust', 'points/summary', 'members', 'settings', 'contacts/copy', 'community/summary', 'community/member' ) as $route ) {
-			$this->assertArrayHasKey( '/' . Routes::NAMESPACE . '/' . $route, $routes, $route );
+			$this->assertArrayHasKey( '/' . Routes::REST_NAMESPACE . '/' . $route, $routes, $route );
 		}
 		$this->assertSame( Ledger::table(), $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', Ledger::table() ) ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery -- a table check.
 		$this->assertStringStartsWith( $wpdb->base_prefix, Ledger::table(), 'One table for the whole network.' );
